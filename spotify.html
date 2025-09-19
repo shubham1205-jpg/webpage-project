@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spotify Homepage</title>
+    <style>
+        body {
+            background-color: #1db954;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        .album-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .album-card {
+            background-color: #121212;
+            padding: 10px;
+            border-radius: 8px;
+            width: 150px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+
+        .album-card:hover {
+            transform: scale(1.05);
+        }
+
+        .album-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .album-card p {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>This is a Homepage for Spotify</h1>
+
+    <section>
+        <h2>Best of AR Rahman</h2>
+        <div class="album-row">
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/2/2e/Raavan_poster.jpg" alt="Raavan">
+                <p>Raavita<br>2022</p>
+            </div>
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/4/4e/Rockstar_%282011_film%29_poster.jpg" alt="Rockstar">
+                <p>Rockstar<br>2011</p>
+            </div>
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/2/2e/Roja_cd.jpg" alt="Roja">
+                <p>Roja<br>1994</p>
+            </div>
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/3/3e/Jaane_Tu_Poster.jpg" alt="Jaane Tu Ya Jaane Na">
+                <p>Jaane Tu... Ya Jaane Na<br>2008</p>
+            </div>
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/7/75/Rang_De_Basanti_poster.jpg" alt="Rang De Basanti">
+                <p>Rang De Basanti<br>2013</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Best of Pink Floyd</h2>
+        <div class="album-row">
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Dark_Side_of_the_Moon.png" alt="Dark Side of the Moon">
+                <p>The Dark Side of the Moon<br>1973</p>
+            </div>
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/1/13/Pink_Floyd_The_Wall_cover.png" alt="The Wall">
+                <p>The Wall</p>
+            </div>
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/9/9f/Wish_You_Were_Here_album_cover.jpg" alt="Wish You Were Here">
+                <p>Wish You Were Here</p>
+            </div>
+            <div class="album-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Pink_Floyd_-_Animals.jpg" alt="Animals">
+                <p>Animals<br>1977</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
